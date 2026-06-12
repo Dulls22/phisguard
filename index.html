@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhishGuard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🛡️</span>
+      <h1>PhishGuard</h1>
+    </div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#edukasi">Edukasi</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+</header>
+ 
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-badge">🔐 Powered by AI</div>
+  <h2>Cek Link Anda,<br><span class="gradient-text">Hindari Phishing</span></h2>
+  <p>Masukkan URL untuk mengecek keamanan link secara cerdas menggunakan kecerdasan buatan</p>
+  <div class="input-box">
+    <input type="text" id="urlInput" placeholder="https://contoh-link.com ...">
+    <button onclick="cekLink()">🔍 Cek dengan AI</button>
+  </div>
+  <div class="ai-result" id="resultBox">
+    Hasil akan muncul di sini...
+  </div>
+</section>
+ 
+<!-- EDUKASI -->
+<section id="edukasi" class="features">
+  <div class="section-header">
+    <span class="section-tag">📚 Pelajari Lebih Lanjut</span>
+    <h2>Edukasi <span class="gradient-text">Phishing</span></h2>
+    <p class="section-desc">Kenali ancaman digital yang mengintai dan cara melindungi diri Anda dari serangan phishing</p>
+  </div>
+ 
+  <!-- STAT BAR -->
+  <div class="stat-bar">
+    <div class="stat-item">
+      <span class="stat-num">3.4 Miliar</span>
+      <span class="stat-label">Email phishing dikirim setiap hari</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">36%</span>
+      <span class="stat-label">Kebocoran data akibat phishing</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">$17.700</span>
+      <span class="stat-label">Kerugian per menit akibat phishing</span>
+    </div>
+  </div>
+ 
+  <!-- EDU CARDS -->
+  <div class="edu-grid">
+ 
+    <!-- CARD 1 - Apa itu Phishing -->
+    <div class="edu-card edu-card--wide">
+      <div class="edu-card__image">
+        <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&q=80" alt="Phishing Illustration" />
+        <div class="edu-card__image-overlay">
+          <span class="edu-tag">Dasar</span>
+        </div>
+      </div>
+      <div class="edu-card__body">
+        <div class="edu-icon">📧</div>
+        <h3>Apa itu Phishing?</h3>
+        <p>Phishing adalah teknik penipuan siber di mana pelaku menyamar sebagai entitas terpercaya — seperti bank, media sosial, atau e-commerce — untuk mencuri informasi sensitif seperti kata sandi, nomor kartu kredit, atau data pribadi lainnya.</p>
+        <ul class="edu-list">
+          <li>Pelaku membuat situs palsu yang mirip aslinya</li>
+          <li>Korban ditipu agar memasukkan data pribadi</li>
+          <li>Data dicuri dan digunakan untuk kejahatan lebih lanjut</li>
+          <li>Sering menyasar pengguna awam yang kurang waspada</li>
+        </ul>
+        <div class="edu-alert">
+          ⚠️ <strong>Fakta:</strong> 96% serangan phishing dilakukan melalui email dan pesan instan.
+        </div>
+      </div>
+    </div>
+ 
+    <!-- CARD 2 - Ciri Link Berbahaya -->
+    <div class="edu-card">
+      <div class="edu-card__image">
+        <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=600&q=80" alt="Suspicious Link" />
+        <div class="edu-card__image-overlay">
+          <span class="edu-tag edu-tag--danger">Waspada</span>
+        </div>
+      </div>
+      <div class="edu-card__body">
+        <div class="edu-icon">⚠️</div>
+        <h3>Ciri-ciri Link Berbahaya</h3>
+        <p>Kenali tanda-tanda URL mencurigakan sebelum Anda mengkliknya. Satu klik saja bisa membahayakan data Anda.</p>
+        <ul class="edu-list">
+          <li>Domain mirip tapi beda sedikit: <code>g00gle.com</code></li>
+          <li>Menggunakan HTTP, bukan HTTPS</li>
+          <li>URL sangat panjang dengan karakter acak</li>
+          <li>Menggunakan URL shortener mencurigakan</li>
+          <li>Domain berakhiran aneh: <code>.xyz</code>, <code>.tk</code></li>
+          <li>Meminta login ulang tanpa sebab jelas</li>
+        </ul>
+      </div>
+    </div>
+ 
+    <!-- CARD 3 - Phishing WhatsApp -->
+    <div class="edu-card">
+      <div class="edu-card__image">
+        <img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=600&q=80" alt="WhatsApp Scam" />
+        <div class="edu-card__image-overlay">
+          <span class="edu-tag edu-tag--warn">Trending</span>
+        </div>
+      </div>
+      <div class="edu-card__body">
+        <div class="edu-icon">📱</div>
+        <h3>Phishing di WhatsApp</h3>
+        <p>WhatsApp menjadi salah satu saluran favorit penipu karena mudah diakses dan tingginya kepercayaan antar pengguna.</p>
+        <ul class="edu-list">
+          <li>Pesan "Anda menang hadiah" dari nomor asing</li>
+          <li>Link undangan grup palsu yang meminta data</li>
+          <li>Modus meminta kode OTP dari "teman"</li>
+          <li>Pesan darurat palsu dari keluarga</li>
+          <li>Tawaran kerja/investasi dengan link berbahaya</li>
+        </ul>
+        <div class="edu-alert edu-alert--warn">
+          📌 <strong>Tips:</strong> Jangan pernah kirimkan kode OTP meskipun diminta oleh "teman" Anda.
+        </div>
+      </div>
+    </div>
+ 
+    <!-- CARD 4 - Keamanan Data Bank -->
+    <div class="edu-card edu-card--wide">
+      <div class="edu-card__image">
+        <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=800&q=80" alt="Bank Security" />
+        <div class="edu-card__image-overlay">
+          <span class="edu-tag edu-tag--danger">Kritis</span>
+        </div>
+      </div>
+      <div class="edu-card__body">
+        <div class="edu-icon">💳</div>
+        <h3>Keamanan Data Perbankan</h3>
+        <p>Data perbankan adalah target utama phisher. Sekali bocor, kerugian finansial bisa sangat besar dan sulit dipulihkan. Lindungi informasi perbankan Anda dengan sangat ketat.</p>
+        <div class="edu-twocol">
+          <div>
+            <strong>❌ Jangan Pernah:</strong>
+            <ul class="edu-list">
+              <li>Memberikan PIN kepada siapa pun</li>
+              <li>Mengirim foto kartu ATM/kredit</li>
+              <li>Memasukkan data di situs tidak resmi</li>
+              <li>Percaya telepon mengatasnamakan bank</li>
+            </ul>
+          </div>
+          <div>
+            <strong>✅ Selalu Lakukan:</strong>
+            <ul class="edu-list">
+              <li>Gunakan aplikasi resmi bank Anda</li>
+              <li>Aktifkan notifikasi transaksi</li>
+              <li>Ganti password secara berkala</li>
+              <li>Aktifkan 2FA di semua akun</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- CARD 5 - Cara Menghindari -->
+    <div class="edu-card">
+      <div class="edu-card__image">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="Security Protection" />
+        <div class="edu-card__image-overlay">
+          <span class="edu-tag">Panduan</span>
+        </div>
+      </div>
+      <div class="edu-card__body">
+        <div class="edu-icon">🔒</div>
+        <h3>Cara Menghindari Phishing</h3>
+        <p>Pencegahan adalah langkah terbaik. Biasakan diri dengan kebiasaan digital yang aman setiap hari.</p>
+        <ul class="edu-list">
+          <li>Verifikasi pengirim sebelum klik link</li>
+          <li>Arahkan kursor ke link tanpa klik dulu</li>
+          <li>Gunakan browser dengan fitur anti-phishing</li>
+          <li>Pasang ekstensi keamanan di browser</li>
+          <li>Update sistem operasi & antivirus rutin</li>
+          <li>Jangan sambungkan ke WiFi publik sembarangan</li>
+        </ul>
+      </div>
+    </div>
+ 
+    <!-- CARD 6 - HTTPS & Website Aman -->
+    <div class="edu-card">
+      <div class="edu-card__image">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80" alt="HTTPS Security" />
+        <div class="edu-card__image-overlay">
+          <span class="edu-tag">Teknis</span>
+        </div>
+      </div>
+      <div class="edu-card__body">
+        <div class="edu-icon">🌐</div>
+        <h3>HTTPS & Website Aman</h3>
+        <p>HTTPS adalah protokol keamanan yang mengenkripsi data antara browser dan server. Namun, HTTPS bukan jaminan mutlak keamanan sebuah situs.</p>
+        <ul class="edu-list">
+          <li>Cek ikon gembok 🔒 di address bar</li>
+          <li>Pastikan URL diawali dengan <code>https://</code></li>
+          <li>Klik ikon gembok untuk lihat sertifikat SSL</li>
+          <li>Waspadai situs HTTPS yang tetap mencurigakan</li>
+          <li>Periksa ejaan domain dengan teliti</li>
+        </ul>
+        <div class="edu-alert">
+          ℹ️ <strong>Ingat:</strong> Situs palsu pun bisa menggunakan HTTPS. Selalu periksa domain-nya!
+        </div>
+      </div>
+    </div>
+ 
+  </div><!-- end edu-grid -->
+</section>
+ 
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="about-bg-decoration"></div>
+ 
+  <div class="about-hero">
+    <span class="section-tag">👋 Tentang Kami</span>
+    <h2>Kenapa <span class="gradient-text">PhishGuard?</span></h2>
+    <p class="about-tagline">Kami hadir karena ancaman siber nyata, dan setiap orang berhak terlindungi.</p>
+  </div>
+ 
+  <div class="about-grid">
+    <div class="about-story">
+      <h3>🎯 Misi Kami</h3>
+      <p>PhishGuard lahir dari keprihatinan meningkatnya korban penipuan digital di Indonesia. Dengan memanfaatkan kecerdasan buatan, kami membantu masyarakat mendeteksi link berbahaya secara cepat, akurat, dan mudah digunakan oleh siapa pun — bahkan tanpa latar belakang teknologi.</p>
+      <p style="margin-top:12px;">Kami percaya bahwa keamanan digital adalah hak semua orang, bukan hanya mereka yang paham teknologi.</p>
+    </div>
+    <div class="about-values">
+      <div class="value-card">
+        <span>🤖</span>
+        <div>
+          <strong>Berbasis AI</strong>
+          <p>Menggunakan model AI terkini untuk analisis URL secara mendalam dan akurat</p>
+        </div>
+      </div>
+      <div class="value-card">
+        <span>⚡</span>
+        <div>
+          <strong>Cepat & Mudah</strong>
+          <p>Cukup paste link dan dapatkan hasil analisis dalam hitungan detik</p>
+        </div>
+      </div>
+      <div class="value-card">
+        <span>🎓</span>
+        <div>
+          <strong>Edukatif</strong>
+          <p>Tidak hanya mendeteksi, kami juga mendidik pengguna agar lebih sadar keamanan siber</p>
+        </div>
+      </div>
+      <div class="value-card">
+        <span>🔓</span>
+        <div>
+          <strong>Gratis & Terbuka</strong>
+          <p>Layanan kami sepenuhnya gratis dan dapat diakses oleh semua kalangan masyarakat</p>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+  <div class="about-team-label">
+    <div class="team-divider"></div>
+    <span>Dibuat dengan ❤️ untuk keamanan digital Indonesia</span>
+    <div class="team-divider"></div>
+  </div>
+ 
+  <div class="about-cta">
+    <h3>Mulai Lindungi Diri Anda Sekarang</h3>
+    <p>Jangan tunggu menjadi korban. Satu klik bisa menyelamatkan data Anda.</p>
+    <a href="#home" class="cta-button">🔍 Cek Link Sekarang</a>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <span>🛡️</span> PhishGuard
+    </div>
+    <p class="footer-tagline">Stay Safe. Stay Smart. Stay Protected.</p>
+    <p class="footer-copy">© 2026 PhishGuard | All rights reserved</p>
+  </div>
+</footer>
+ 
+<script src="ai.js"></script>
+</body>
+</html>
